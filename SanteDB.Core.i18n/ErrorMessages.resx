@@ -292,6 +292,9 @@ Bundle Contents: {2}</value>
   <data name="INVALID_CLASS_CODE" xml:space="preserve">
     <value>Classification code is not valid on this type</value>
   </data>
+  <data name="INVALID_CONTEXT" xml:space="preserve">
+    <value>This feature cannot be used in this context or with this action.</value>
+  </data>
   <data name="INVALID_EXPRESSION_TYPE" xml:space="preserve">
     <value>Invalid expression type. Expected {0} but was given {1}</value>
   </data>

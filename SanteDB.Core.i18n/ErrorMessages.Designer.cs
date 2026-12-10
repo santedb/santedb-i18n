@@ -584,6 +584,15 @@ namespace SanteDB.Core.i18n {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to This feature cannot be used in this context or with this action..
+        /// </summary>
+        public static string INVALID_CONTEXT {
+            get {
+                return ResourceManager.GetString("INVALID_CONTEXT", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Invalid expression type. Expected {0} but was given {1}.
         /// </summary>
         public static string INVALID_EXPRESSION_TYPE {
